@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suzanaah Portal</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <link rel="manifest" href="manifest.json">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="theme-color" content="#4B3621">
+
+</head>
+<body>
+
+    <div id="app">
+        <h1 class="school-name">Suzanaah Nursery & Primary School</h1>
+        <p class="tagline">Education for a better tomorrow</p>
+        
+        <div id="login-form">
+            <input type="email" id="email" placeholder="Staff Email">
+            <input type="password" id="password" placeholder="Password">
+            <button onclick="signIn()">Enter Portal</button>
+        </div>
+    </div>
+
+    <script defer src="app.js"></script>
+</body>
+</html>
